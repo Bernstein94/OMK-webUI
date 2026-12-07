@@ -247,6 +247,10 @@
     <string name="soter_local_desc">本機隨機簽章憑證和 CPU-ID，可用於檢測器測試，不支援指紋支付驗證。</string>
     <string name="soter_local_enabled">啟用 SOTER</string>
     <string name="soter_local_enabled_desc">僅作用於個別分配身分的 APP，關閉後恢復原廠 SOTER 路徑。</string>
+  <string name="soter_forge_title">使用 Zygisk SOTER 接管（實驗）</string>
+  <string name="soter_forge_desc">由 Zygisk 載荷在 soterserver 程序內應答全部方法，與本地身分注入互斥；開啟後本地身分注入停止。</string>
+  <string name="soter_forge_needs_master">請先開啟 SOTER 總開關。</string>
+  <string name="soter_forge_inject_paused">已由 Zygisk 接管，本地身分注入暫停。</string>
     <string name="soter_local_random">本機隨機身分</string>
     <string name="soter_local_add">新增本機隨機身分</string>
     <string name="soter_local_stock">保持原廠 SOTER</string>
